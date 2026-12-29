@@ -137,10 +137,11 @@ function App() {
                   <span className="rank-label">おすすめ第{selectedStore.rank}位</span>
                 )}
             </div>
-            
+
+            <img src={selectedStore.image} alt={selectedStore.storeName} className="store-image" />
+
             <div className="review-body">
               <div className="review-content">
-                <img src={selectedStore.image} alt={selectedStore.storeName} className="store-image" />
                 <div className="notes-box">
                   <strong>⚠️ 注意事項</strong>
                   <p>{selectedStore.notes}</p>

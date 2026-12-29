@@ -137,6 +137,7 @@ header h1 {
 
 /* 【修正】画像表示エリアの設定 */
 .store-image {
+  display: block;
   width: 100%;
   height: 450px;          /* 目安の450pxに高さを固定 */
   object-fit: cover;     /* 画像の比率を保ったまま領域を埋める（はみ出しはトリミング） */
@@ -216,6 +217,8 @@ header h1 {
   padding: 20px;
   gap: 20px;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   box-shadow: 0 2px 4px rgba(0,0,0,0.05);
   border: 1px solid #f0f0f0;
 }
