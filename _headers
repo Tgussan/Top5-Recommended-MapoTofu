@@ -1,0 +1,18 @@
+# 全ページ共通のセキュリティヘッダー
+/Top5-Recommended-MapoTofu/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# HTMLは更新がすぐ反映されるよう都度確認
+/Top5-Recommended-MapoTofu/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Viteが出力するハッシュ付きJS/CSSなどの長期キャッシュ
+/Top5-Recommended-MapoTofu/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# public/images 配下（ファイル名固定で差し替える可能性があるため immutable は付けない例）
+/Top5-Recommended-MapoTofu/images/*
+  Cache-Control: public, max-age=86400
+  

@@ -3,6 +3,9 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  // GitHub PagesのURLが https://<username>.github.io/<repo>/ の場合は '/<repo>/' に書き換え
-  base: './', 
+  // Cloudflareに乗り換え
+  build: {
+    outDir: 'dist/Top5-Recommended-MapoTofu',
+    emptyOutDir: true,
+  },
 })
