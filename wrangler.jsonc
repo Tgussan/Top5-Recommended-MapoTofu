@@ -8,5 +8,5 @@
     "not_found_handling": "404-page"
   },
   // 仮URL確認のため最初は true にする（本番切替後に false へ変更）
-  "workers_dev": true
+  "workers_dev": false
 }
